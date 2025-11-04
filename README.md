@@ -72,9 +72,9 @@ Here are some of my highlighted projects:
 | Project                          | Tech              | GitHub Link                                                                                            |
 | -------------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------ |
 | Personal Finance Manager         | JavaScript        | [myapp-personal-finance-manager](https://github.com/mintesinotmulu/myapp-personal-finance-manager)     |
-| Meter Digitization               | JavaScript        | [meter_digitization](https://github.com/mintesinotmulu/meter_digitization)                             |
+| Meter Digitization               | MERN     | [meter_digitization](https://github.com/mintesinotmulu/meter_digitization)                             |
 | Amazon Frontend Clone            | JavaScript, React | [amazon-frontend-react](https://github.com/mintesinotmulu/amazon-frontend-react)                       |
-| Patient Record Management System | JavaScript        | [patient_record_management_system](https://github.com/mintesinotmulu/patient_record_management_system) |
+| Patient Record Management System | MERN       | [patient_record_management_system](https://github.com/mintesinotmulu/patient_record_management_system) |
 | VIP Gifts Website                | JavaScript        | [VipgiftWEBSITE](https://github.com/mintesinotmulu/VipgiftWEBSITE)                                     |
 
 ---
